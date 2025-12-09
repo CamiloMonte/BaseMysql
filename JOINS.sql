@@ -91,7 +91,7 @@ FROM
 LEFT JOIN Pacientes ON Citas.Id_paciente = Pacientes.Id_paciente;
 
 
--- 5.8 Todas las especialidades y sus médicos (si alguna especialidad no tiene médicos, mostrarla igual)
+--  Todas las especialidades y sus médicos (si alguna especialidad no tiene médicos, mostrarla igual)
 SELECT 
     Especialidades.Id_especialidad,
     Especialidades.Tipo_especialidad,
